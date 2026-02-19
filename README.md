@@ -1,16 +1,18 @@
-## Hi there 👋
+# Selam, ben Mert.
 
-<!--
-**mertcanxxdoksoz-byte/mertcanxxdoksoz-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Karamanoğlu Mehmetbey Üniversitesi (KMÜ) Bilgisayar Programcılığı 1. sınıf öğrencisiyim. 2026 yılını kendim için bir "gelişim senesi" olarak belirledim. Yazılım alanında her gün yeni bir şeyler öğrenmeye ve kendimi geliştirmeye odaklanıyorum. En büyük hedeflerimden biri de Erasmus+ programıyla Avrupa'da staj yaparak uluslararası bir tecrübe kazanmak.
 
-Here are some ideas to get you started:
+### Nelerle Uğraşıyorum?
+- **Python:** Temel algoritma mantığı ve Nesne Yönelimli Programlama (OOP) üzerinde çalışıyorum.
+- **C#:** Masaüstü ve backend mimarilerinin temellerini atıyorum.
+- **Web Tasarım:** HTML ve CSS kullanarak arayüz kodlamaları yapıyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Şu Anki Odak Noktam
+- İngilizce seviyemi teknik dokümanları rahatça okuyacak seviyeye taşımak.
+- Öğrendiğim teorik bilgileri pratik projelere dökmek.
+
+### İletişim
+- **LinkedIn:** www.linkedin.com/in/mertcan-doksöz
+
+---
+"Kod yazmak bir yetenek değil, sabır işidir."
